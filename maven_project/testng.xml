@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="tesng_1.skiptest"/>
+      <class name="tesng_1.sauce_test"/>
+      <class name="tesng_1.dependency_p1"/>
+      <class name="tesng_1.website_pg1"/>
+      <class name="tesng_1.testpriority"/>
+      <class name="tesng_1.test_p1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="25" passed="23" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-11T13:04:48 IST" name="Suite" finished-at="2025-08-11T13:05:35 IST" duration-ms="46128">
+    <groups>
+    </groups>
+    <test started-at="2025-08-11T13:04:48 IST" name="Test" finished-at="2025-08-11T13:05:35 IST" duration-ms="46128">
+      <class name="tesng_1.dependency_p1">
+        <test-method signature="highschool()[pri:0, instance:tesng_1.dependency_p1@4d1c00d0]" started-at="2025-08-11T13:05:16 IST" name="highschool" finished-at="2025-08-11T13:05:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- highschool -->
+        <test-method signature="highersecondaryschool()[pri:0, instance:tesng_1.dependency_p1@4d1c00d0]" started-at="2025-08-11T13:05:16 IST" name="highersecondaryschool" finished-at="2025-08-11T13:05:16 IST" depends-on-methods="tesng_1.dependency_p1.highschool" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- highersecondaryschool -->
+        <test-method signature="college()[pri:0, instance:tesng_1.dependency_p1@4d1c00d0]" started-at="2025-08-11T13:05:16 IST" name="college" finished-at="2025-08-11T13:05:16 IST" depends-on-methods="tesng_1.dependency_p1.highersecondaryschool" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- college -->
+      </class> <!-- tesng_1.dependency_p1 -->
+      <class name="tesng_1.sauce_test">
+        <test-method is-config="true" signature="launch()[pri:0, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:04:45 IST" name="launch" finished-at="2025-08-11T13:04:47 IST" duration-ms="1973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="openurl()[pri:0, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:04:48 IST" name="openurl" finished-at="2025-08-11T13:04:51 IST" duration-ms="2975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openurl -->
+        <test-method signature="login()[pri:1, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:04:51 IST" name="login" finished-at="2025-08-11T13:04:58 IST" duration-ms="6675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addtocart()[pri:2, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:04:58 IST" name="addtocart" finished-at="2025-08-11T13:05:00 IST" duration-ms="2178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addtocart -->
+        <test-method signature="gotocart()[pri:3, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:05:00 IST" name="gotocart" finished-at="2025-08-11T13:05:02 IST" duration-ms="2139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gotocart -->
+        <test-method signature="checkout()[pri:4, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:05:02 IST" name="checkout" finished-at="2025-08-11T13:05:05 IST" duration-ms="2136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkout -->
+        <test-method signature="info()[pri:5, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:05:05 IST" name="info" finished-at="2025-08-11T13:05:13 IST" duration-ms="8824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- info -->
+        <test-method signature="finish()[pri:6, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:05:13 IST" name="finish" finished-at="2025-08-11T13:05:16 IST" duration-ms="2151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tesng_1.sauce_test@3c9754d8]" started-at="2025-08-11T13:05:35 IST" name="close" finished-at="2025-08-11T13:05:35 IST" duration-ms="6" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.66)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [544aea68a02c22c402c86768426d4b1d, close {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.66, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\alexb\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51165}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51165/devtoo..., se:cdpVersion: 139.0.7258.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 544aea68a02c22c402c86768426d4b1d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.66)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [544aea68a02c22c402c86768426d4b1d, close {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.66, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\alexb\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51165}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51165/devtoo..., se:cdpVersion: 139.0.7258.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 544aea68a02c22c402c86768426d4b1d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:617)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:621)
+at org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:417)
+at tesng_1.sauce_test.close(sauce_test.java:98)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:386)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- tesng_1.sauce_test -->
+      <class name="tesng_1.test_p1">
+        <test-method signature="firsttestcase()[pri:0, instance:tesng_1.test_p1@bcec361]" started-at="2025-08-11T13:05:35 IST" name="firsttestcase" finished-at="2025-08-11T13:05:35 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firsttestcase -->
+        <test-method signature="fourthtestcase()[pri:0, instance:tesng_1.test_p1@bcec361]" started-at="2025-08-11T13:05:35 IST" name="fourthtestcase" finished-at="2025-08-11T13:05:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourthtestcase -->
+        <test-method signature="secondttestcase()[pri:0, instance:tesng_1.test_p1@bcec361]" started-at="2025-08-11T13:05:35 IST" name="secondttestcase" finished-at="2025-08-11T13:05:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondttestcase -->
+        <test-method signature="thirdtestcase()[pri:0, instance:tesng_1.test_p1@bcec361]" started-at="2025-08-11T13:05:35 IST" name="thirdtestcase" finished-at="2025-08-11T13:05:35 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- thirdtestcase -->
+      </class> <!-- tesng_1.test_p1 -->
+      <class name="tesng_1.testpriority">
+        <test-method signature="firstgear()[pri:0, instance:tesng_1.testpriority@4e08711f]" started-at="2025-08-11T13:05:34 IST" name="firstgear" finished-at="2025-08-11T13:05:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstgear -->
+        <test-method signature="thirdgear()[pri:1, instance:tesng_1.testpriority@4e08711f]" started-at="2025-08-11T13:05:34 IST" name="thirdgear" finished-at="2025-08-11T13:05:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- thirdgear -->
+        <test-method signature="secondgear()[pri:2, instance:tesng_1.testpriority@4e08711f]" started-at="2025-08-11T13:05:35 IST" name="secondgear" finished-at="2025-08-11T13:05:35 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondgear -->
+        <test-method signature="startthecar()[pri:3, instance:tesng_1.testpriority@4e08711f]" started-at="2025-08-11T13:05:35 IST" name="startthecar" finished-at="2025-08-11T13:05:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startthecar -->
+      </class> <!-- tesng_1.testpriority -->
+      <class name="tesng_1.website_pg1">
+        <test-method is-config="true" signature="launchbrowers()[pri:0, instance:tesng_1.website_pg1@4b2bac3f]" started-at="2025-08-11T13:04:47 IST" name="launchbrowers" finished-at="2025-08-11T13:04:48 IST" duration-ms="937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchbrowers -->
+        <test-method signature="opengoogle()[pri:0, instance:tesng_1.website_pg1@4b2bac3f]" started-at="2025-08-11T13:05:16 IST" name="opengoogle" finished-at="2025-08-11T13:05:17 IST" duration-ms="1214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opengoogle -->
+        <test-method signature="openyahoo()[pri:1, instance:tesng_1.website_pg1@4b2bac3f]" started-at="2025-08-11T13:05:17 IST" name="openyahoo" finished-at="2025-08-11T13:05:34 IST" duration-ms="17632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openyahoo -->
+        <test-method signature="openbing()[pri:2, instance:tesng_1.website_pg1@4b2bac3f]" started-at="2025-08-11T13:05:34 IST" name="openbing" finished-at="2025-08-11T13:05:34 IST" duration-ms="14" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.66)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6910f136de0e37f95f3c98b5be3fe230, get {url=https://www.bing.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.66, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\alexb\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51180}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51180/devtoo..., se:cdpVersion: 139.0.7258.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6910f136de0e37f95f3c98b5be3fe230]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.66)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6910f136de0e37f95f3c98b5be3fe230, get {url=https://www.bing.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.66, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\alexb\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51180}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51180/devtoo..., se:cdpVersion: 139.0.7258.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6910f136de0e37f95f3c98b5be3fe230
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:312)
+at tesng_1.website_pg1.openbing(website_pg1.java:30)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openbing -->
+        <test-method is-config="true" signature="closelaunch()[pri:0, instance:tesng_1.website_pg1@4b2bac3f]" started-at="2025-08-11T13:05:35 IST" name="closelaunch" finished-at="2025-08-11T13:05:35 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closelaunch -->
+      </class> <!-- tesng_1.website_pg1 -->
+      <class name="tesng_1.skiptest">
+        <test-method signature="startthecar()[pri:0, instance:tesng_1.skiptest@5bf0d49]" started-at="2025-08-11T13:04:48 IST" name="startthecar" finished-at="2025-08-11T13:04:48 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startthecar -->
+        <test-method signature="secondgear()[pri:1, instance:tesng_1.skiptest@5bf0d49]" started-at="2025-08-11T13:04:48 IST" name="secondgear" finished-at="2025-08-11T13:04:48 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondgear -->
+        <test-method signature="fristgear()[pri:2, instance:tesng_1.skiptest@5bf0d49]" started-at="2025-08-11T13:04:48 IST" name="fristgear" finished-at="2025-08-11T13:04:48 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fristgear -->
+      </class> <!-- tesng_1.skiptest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
